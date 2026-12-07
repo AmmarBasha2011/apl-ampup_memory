@@ -1,0 +1,20 @@
+{
+  "name": "ampup_memory",
+  "package": "ampup-memory",
+  "version": "1.0.0",
+  "title": "مكتبة ampup_memory — مكتبة ampup_memory للغة APL للغة APL",
+  "description": "مكتبة ampup_memory للغة APL. كلمات عربية للغة APL تلف حزمة ampup_memory.",
+  "entry": "ampup_memory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ampup-memory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ampup_memory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ampup_memory"
+}
